@@ -1,2 +1,2 @@
 # aws-cloud-
-repository for cloud 
+repository for cloud engineers
